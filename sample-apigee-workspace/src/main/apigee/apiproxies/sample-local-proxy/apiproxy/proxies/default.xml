@@ -1,0 +1,16 @@
+<ProxyEndpoint name="default">
+  
+  
+  
+  <HTTPProxyConnection>
+    <BasePath>/ejemplo-proxy-local</BasePath>
+  </HTTPProxyConnection>
+  
+  
+  
+  <RouteRule name="backend">
+    <TargetEndpoint>backend</TargetEndpoint>
+  </RouteRule>
+
+  
+</ProxyEndpoint>
